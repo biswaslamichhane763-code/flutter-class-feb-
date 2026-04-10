@@ -1,0 +1,9 @@
+
+import 'package:stateclasswork/model/product_model.dart';
+
+class CartItemModel {
+  ProductModel product;
+  int quantity;
+
+  CartItemModel({required this.product, this.quantity =1 });
+}
